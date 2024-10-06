@@ -12,7 +12,9 @@ El módulo requiere un argumento y presenta tres opciones disponibles, las cuale
 * [1]: Resistencia, reactancia y ampacidad en corriente alterna de conductores de cobre a 75 °C, 3 fases a 60 Hz con aislamiento hasta 600V, tres conductores individuales en un tubo conduit.
 * [2]: Resistencia, reactancia y ampacidad en corriente alterna de conductores de aluminio a 75 °C, 3 fases a 60 Hz con aislamiento hasta 600V, tres conductores individuales en un tubo conduit.   
 
-![](https://i.ibb.co/bzTfBvz/modulo-dbc.png)
 * [3]: Resistencia y ampacidad en corriente directa para cables de cobre trenzado a 20 °C y con aislamiento hasta 600V, tres conductores individuales en un tubo conduit.
+
+
+![](https://i.ibb.co/bzTfBvz/modulo-dbc.png)
 
 
