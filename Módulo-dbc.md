@@ -2,7 +2,7 @@ El módulo dbc proporciona los parámetros de conductores comerciales, incluyend
 
 Para acceder a la tabla completa de conductores comerciales que se presenta en la introducción de esta unidad, puede consultarla utilizando el módulo dbc mediante la siguiente instrucción: 
 
-```
+```python
 from electricalwiresizes import dbc
 dbc(1)
 ```
