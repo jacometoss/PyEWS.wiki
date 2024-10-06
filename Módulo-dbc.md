@@ -4,6 +4,7 @@ Para acceder a la tabla completa de conductores comerciales que se presenta en l
 
 ```
 from electricalwiresizes import dbc
-dbc(1)```
+dbc(1)
+```
 
 
