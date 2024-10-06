@@ -14,6 +14,6 @@ El módulo requiere un argumento y presenta tres opciones disponibles, las cuale
 * [**3**]: Resistencia y ampacidad en corriente directa para cables de cobre trenzado a 20 °C y con aislamiento hasta 600V, tres conductores individuales en un tubo conduit.
 
 
-![](https://i.ibb.co/bzTfBvz/modulo-dbc.png)
+![](https://i.ibb.co/6vg6X5B/modulo-dbc.png)
 
 
