@@ -1,1 +1,1 @@
-s
+El módulo dbc proporciona los parámetros de conductores comerciales, incluyendo el área, calibre, resistencia, reactancia inductiva y capacidad de corriente (ampacidad), tanto para corriente alterna como continua. Estos datos almacenados cumplen con las regulaciones de la normativa NOM-001-SEDE-2012
