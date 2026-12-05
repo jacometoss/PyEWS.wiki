@@ -16,8 +16,15 @@ El módulo requiere un argumento y presenta tres opciones disponibles, las cuale
 En la **Figura 1** se muestra la consulta de las características de los conductores de material cobre en corriente alterna.
 
 
-[[File:https://i.ibb.co/6vg6X5B/modulo-dbc.png|thumb|center|600px|Figura 1: Resistencia, reactancia y ampacidad en corriente alterna de conductores de material cobre. Fuente: Elaboración propia.]]
+<figure style="text-align:center;">
+  <img src="https://i.ibb.co/6vg6X5B/modulo-dbc.png"
+       style="width:60%; max-width:600px; height:auto;" />
+  <figcaption>
+    <b>Figura 1.</b> Resistencia, reactancia y ampacidad en corriente alterna de conductores de material cobre.
+    <br />
+    <i>Fuente: Elaboración propia.</i>
+  </figcaption>
+</figure>
 
-**
 
 
