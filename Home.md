@@ -218,7 +218,7 @@ B[ElectricalWireSizes 0.1.31]-->db[(Database)]
 
 ## **Copyright**
 
-©2024 en adelante, Marco Polo Jácome Toss (http://electricalwiresizes.org).
+©2026 en adelante, Marco Polo Jácome Toss (http://electricalwiresizes.org).
 
 Este programa es software libre: usted puede redistribuirlo y /o modificarlo bajo los términos de la Licencia General GNU (GNU **General Public License**) publicado por la Fundación para el Software Libre para la versión 3 de dicha Licencia o anterior, o cualquier versión posterior.
 
