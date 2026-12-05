@@ -38,11 +38,6 @@ La vida es como una batería y en cada momento uno va perdiendo una pequeña par
 
 El [donativo](https://ko-fi.com/jacometoss) apoya a este proyecto, la aportación mínima es de $2 dólares, algo insignificante para algo de este nivel.
 
-## **Curso instruccional ElectricalWireSizes**
-
-Si eres de las personas que no les gusta esperar y desea impulsar el desarrollo del software libre puedes adquirir el curso instruccional, en este se explica la forma correcta de usar el paquete ElectricalWireSizes, para adquirirlo da [clic aquí](https://electricalwiresizes.org/courses/ews0131).
-
-El curso esta estructurado en lecciones, puedes consultar el contenido dando [clic aquí](https://electricalwiresizes.org/courses/ews0131).
 
 ## **Instalación**
 
