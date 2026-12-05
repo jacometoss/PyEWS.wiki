@@ -228,5 +228,5 @@ Vea la información de Licencia de `ElectricalWireSizes` para más detalle.
 
 ------
 
-©2024  en adelante, [ElectricalWireSizes](https://electricalwiresizes.org/)
+©2026  en adelante, [ElectricalWireSizes](https://electricalwiresizes.org/)
 ``````
