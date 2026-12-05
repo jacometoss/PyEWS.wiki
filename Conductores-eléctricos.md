@@ -18,7 +18,7 @@ En la **Figura 1** se muestra la consulta de las características de los conduct
 
 <figure style="text-align:center;">
   <img src="https://i.ibb.co/6vg6X5B/modulo-dbc.png"
-       style="width:60%; max-width:600px; height:auto;" />
+       style="width:40%; max-width:500px; height:auto;" />
   <figcaption>
     <b>Figura 1.</b> Resistencia, reactancia y ampacidad en corriente alterna de conductores de material cobre.
     <br />
